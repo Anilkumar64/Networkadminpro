@@ -1,0 +1,3 @@
+/home/anilreddy/Documents/Projects/NetAdmin Pro/build/CMakeFiles/netadmin.dir
+/home/anilreddy/Documents/Projects/NetAdmin Pro/build/CMakeFiles/edit_cache.dir
+/home/anilreddy/Documents/Projects/NetAdmin Pro/build/CMakeFiles/rebuild_cache.dir
